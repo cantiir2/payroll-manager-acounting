@@ -1,0 +1,6 @@
+# https://tea.xyz/what-is-this-file
+---
+version: 1.0.0
+codeOwners:
+  - '0x02723Fe84869EeE3A87e01138528B586b1b9eAa1'
+quorum: 1
