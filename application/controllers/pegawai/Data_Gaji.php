@@ -44,7 +44,7 @@ class Data_Gaji extends CI_Controller {
 			FROM data_pegawai
 			INNER JOIN data_kehadiran ON data_kehadiran.nik=data_pegawai.nik
 			INNER JOIN data_jabatan ON data_jabatan.nama_jabatan=data_pegawai.jabatan
-			WHERE data_kehadiran.id_kehadiran = '$id'")->result();
+			WHERE data_kehadiran.id_kehadiran = ".$this->db->escape($id)." AND data_kehadiran.nik = ".$this->db->escape($this->session->userdata('nik')))->result();
 		$this->load->view('template_pegawai/header',$data);
 		$this->load->view('pegawai/cetak_slip_gaji', $data);
 	}
